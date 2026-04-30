@@ -1,0 +1,40 @@
+/* Table of content css styles */
+
+/* Initially hide the navigation (table of contents) */
+.wp-block-rank-math-toc-block nav {
+    display: none;
+    transition: opacity 0.3s;
+}
+
+/* Style the table of contents heading for a clickable appearance */
+.wp-block-rank-math-toc-block h2 {
+    cursor: pointer;
+}
+
+/* Style links for better appearance */
+.wp-block-rank-math-toc-block a {
+    color: #007BFF;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.wp-block-rank-math-toc-block a:hover {
+    color: #0056b3;
+}
+
+div#rank-math-toc {
+    border: 2px solid #c3bebe;
+    border-radius: 8px;
+    padding: 12px 16px;
+    background-color: #f1f1f3;
+}
+.wp-block-rank-math-toc-block h2 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.wp-block-rank-math-toc-block li {
+    padding: 2px 0px !important;
+}
+
+
+
